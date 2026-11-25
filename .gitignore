@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+!.env.example
+.ipynb_checkpoints/
+node_modules/
+build/
+*.class
+*.exe
+.idea/
+.vscode/
+result.zip
+answers.npz
